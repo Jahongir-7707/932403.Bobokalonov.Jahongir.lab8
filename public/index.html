@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расписание занятий · 932403</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/main.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div>
+        <p class="group">Учебная группа 932403</p>
+        <h1>Расписание занятий</h1>
+      </div>
+      <button type="button" id="add" class="primary">＋ Добавить занятие</button>
+    </header>
+    <section class="board" aria-labelledby="week-title">
+      <div class="toolbar">
+        <h2 id="week-title">Учебная неделя</h2>
+        <label>День недели <select id="filter"></select></label>
+      </div>
+      <p id="status" role="status"></p>
+      <button type="button" id="retry" hidden>Повторить загрузку</button>
+      <div id="days" class="days"></div>
+    </section>
+  </main>
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="lesson-form">
+      <h2 id="editor-title"></h2>
+      <label>Предмет <input name="subject" required maxlength="100" autofocus></label>
+      <label>Преподаватель <input name="teacher" required maxlength="100"></label>
+      <label>Аудитория <input name="room" required maxlength="100"></label>
+      <label>День недели <select name="day" id="lesson-day" required></select></label>
+      <div class="times">
+        <label>Начало <input type="time" name="start_time" required></label>
+        <label>Окончание <input type="time" name="end_time" required></label>
+      </div>
+      <p id="edit-error" class="error" role="alert"></p>
+      <div class="actions">
+        <button type="button" data-close>Отмена</button>
+        <button type="submit" class="primary">Сохранить</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="confirmation" aria-labelledby="delete-title" aria-describedby="delete-summary">
+    <form id="delete-form">
+      <h2 id="delete-title">Удалить занятие?</h2>
+      <p id="delete-summary"></p>
+      <p id="delete-error" class="error" role="alert"></p>
+      <div class="actions">
+        <button type="button" data-close autofocus>Отмена</button>
+        <button type="submit" class="danger">Удалить</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
