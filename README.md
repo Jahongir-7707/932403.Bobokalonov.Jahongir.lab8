@@ -9,6 +9,16 @@
 
 Объединить клиентский интерфейс, HTTP API и базу данных в одном веб-приложении. Приложение показывает повторяющееся недельное расписание одной учебной группы. Можно просмотреть всю неделю или выбрать день, добавить, изменить и удалить занятие.
 
+## Скриншоты приложения
+
+### Главное окно приложения
+<img width="1916" height="991" alt="image" src="https://github.com/user-attachments/assets/9897fb23-5056-421f-be76-ba7204253088" />
+
+### Проверка пересечения занятий
+<img width="1916" height="992" alt="image" src="https://github.com/user-attachments/assets/1f5c31b6-7c60-4ffc-af0d-901db1e9220c" />
+
+
+
 ## Инструменты
 
 HTML5, CSS3 (Grid, Flexbox, медиазапросы), JavaScript ES6+ (модули, Fetch API), Node.js, Express 5, SQLite через встроенный `node:sqlite`, `node:test` и DevTools браузера. [Node.js SQLite](https://nodejs.org/api/sqlite.html) · [Express 5](https://expressjs.com/en/5x/api/)
