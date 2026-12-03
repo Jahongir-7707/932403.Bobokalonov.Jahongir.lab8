@@ -98,7 +98,6 @@ Invoke-RestMethod $item -Method Delete
 | `public/styles.css` | Адаптация сетки, оформление, фокус и цвета |
 | `public/main.js` | Запросы к API, фильтрация и работа с диалогами |
 | `test/schedule.test.js` | Автоматические проверки HTTP API и SQLite |
-| `DEFENSE.md` | Таблица и сценарий для защиты |
 
 ## Проверки
 
